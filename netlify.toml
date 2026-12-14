@@ -1,0 +1,8 @@
+[build]
+  command = "cd agentguard-web && npm install && npm run build"
+  publish = "agentguard-web/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
